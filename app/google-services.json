@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "214537785662",
+    "project_id": "njspen2026-27",
+    "storage_bucket": "njspen2026-27.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214537785662:android:16a30e87f4c2552286dc6f",
+        "android_client_info": {
+          "package_name": "bd.nextgendev.prayerlock"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfExxqthVQ-Eu2JSrhJRE2BlVpDdeA0f4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
